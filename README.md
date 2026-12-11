@@ -52,6 +52,3 @@ An ESP32-based smart medicine dispensing system with servo-controlled compartmen
 ## How It Works
 On boot, the device runs the four doses in order: Morning, Afternoon (before food), Afternoon (after food), and Night. For each dose, the lid opens, the reminder plays, and the device waits for the IR sensor to detect the hand. Dispensing works without WiFi; the dashboard is available only when connected.
 
-## Future Improvements
-- Trigger each dose at its scheduled RTC time instead of running them in sequence on boot
-- Store dose history so the dashboard survives reboots
