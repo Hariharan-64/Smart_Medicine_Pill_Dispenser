@@ -1,10 +1,6 @@
 # Smart_Medicine_Pill_Dispenser
 An ESP32-based smart medicine dispensing system with servo-controlled compartments, IR-based hand detection, DFPlayer audio reminders, DS3231 RTC scheduling, LCD display, and web dashboard for tracking compliance with 1-minute intake windows and automatic timeout handling.
 
-# Smart Medicine Pill Dispenser
-
-An ESP32-based medicine dispenser with servo-controlled lid compartments, IR-based intake detection, DFPlayer audio reminders, a 16×2 LCD, and a web dashboard that tracks dose compliance.
-
 ## Features
 - Four dose slots per run: Morning, Afternoon (before food), Afternoon (after food), and Night
 - Servo-controlled lid per compartment (three servos; the afternoon servo serves both afternoon doses)
